@@ -5,7 +5,6 @@
 // as a char and two numbers as floats and then it returns
 // the result of doing the operation on the two numbers.
 #include <iostream>
-#include <iomanip>
 #include <string>
 #include <cmath>
 
